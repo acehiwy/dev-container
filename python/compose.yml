@@ -1,0 +1,15 @@
+name: dev-container-python
+
+services:
+  app:
+    build:
+      dockerfile: local.Dockerfile
+    volumes:
+        - .:/usr/src/app
+    # ports:
+    #   - 22222:22222
+    command: sleep infinity
+
+
+# volumes:
+#   app-node-modules:
