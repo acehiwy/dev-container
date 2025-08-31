@@ -1,0 +1,16 @@
+name: dev-container-fastAPI
+
+services:
+  app:
+    build:
+      dockerfile: local.Dockerfile
+    volumes:
+        - .:/usr/src/app
+        - app-3rd-party-packages:/home/appuser/.local
+    ports:
+      - 20100:8000
+    command: sleep infinity
+
+
+volumes:
+  app-3rd-party-packages:
